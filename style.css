@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin:o;
+    line-height: 1.6;
+    color: rgb(255, 102, 0);
+}
+header {
+    background-color: orange;
+    padding: 15px 30px;
+    box-shadow: 02px 5px rgba(0,0,0,1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo a {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #b32a00; /* Brand color */
+    text-decoration: none;
+}
+
+/* Navigation Styles (the "header buttons") */
+nav ul {
+    list-style: none; /* Remove bullet points */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Arrange links horizontally */
+}
+
+nav li {
+    margin: 0 15px; /* Spacing between navigation items */
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    padding: 8px 12px; /* Padding for "button" feel */
+    border-radius: 5px; /* Slightly rounded corners */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transitions */
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #f0f0f0; /* Light background on hover */
+    color: #ff8800; /* Highlight color on hover */
+}
+
+/* Styles for actual 'button' elements (e.g., Log In, Sign Up) */
+.user-actions .button {
+    display: inline-block; /* Treat links as block-like for padding */
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.user-actions .button {
+    background-color: #e0e0e0;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.user-actions .button:hover {
+    background-color: #d0d0d0;
+}
+
+.user-actions .button.primary {
+    background-color: #007bff; /* Primary button color */
+    color: white;
+    border: 1px solid #007bff;
+}
+
+.user-actions .button.primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Main Content Styles (just for context) */
+main {
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.wing {
+    background-color: #f39f5f;
+    padding: 60px 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.wing h1 {
+    color: #b38900d3;
+    margin-bottom: 15px;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #b35702;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Responsive Adjustments (optional, but good practice) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column; /* Stack items vertically */
+        align-items: flex-start;
+        padding: 15px 20px;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    nav {
+        width: 100%; /* Take full width */
+        margin-bottom: 15px;
+    }
+
+    nav ul {
+        flex-direction: column; /* Stack nav items vertically */
+        align-items: flex-start;
+    }
+
+    nav li {
+        margin: 5px 0; /* Adjust spacing */
+    }
+
+    nav a {
+        width: 100%; /* Make links full width */
+        text-align: left;
+    }
+
+    .user-actions {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .user-actions .button {
+        margin-left: 0;
+        margin-right: 10px;
+    }
+}
